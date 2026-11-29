@@ -1,0 +1,33 @@
+/* Change history (step 2.3, D-035): History page of a record and Recent changes. */
+
+.history-table { width: 100%; }
+.history-table td { vertical-align: top; }
+.history-when { white-space: nowrap; }
+
+.history-changes { margin: 0; padding: 0; list-style: none; }
+.history-changes li { margin: 0 0 2px; padding: 0; list-style: none; }
+
+.history-muted { color: var(--body-quiet-color); }
+
+.history-action {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.history-action-created { background: #DCFCE7; color: #166534; }
+.history-action-changed { background: #DBEAFE; color: #1E3A8A; }
+.history-action-deleted { background: #FEE2E2; color: #991B1B; }
+
+.history-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+.history-filters label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.history-filters select { min-width: 160px; }
+.history-note { color: var(--body-quiet-color); margin: 0 0 12px; }

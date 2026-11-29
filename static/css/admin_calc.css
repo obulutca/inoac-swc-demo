@@ -1,0 +1,71 @@
+/* Calculated station totals on the operation page (step 1.5). Colours from DESIGN.md. */
+
+.calc-kpis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 4px 0 14px;
+}
+.calc-kpi dt {
+  font-size: 0.75rem;
+  color: var(--body-quiet-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.calc-kpi dd {
+  margin: 2px 0 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+table.calc-table {
+  width: 100%;
+  max-width: 900px;
+  border-collapse: collapse;
+}
+table.calc-table th,
+table.calc-table td {
+  padding: 6px 10px;
+  text-align: right;
+  white-space: nowrap;
+}
+table.calc-table th[scope="row"],
+table.calc-table thead th:first-child {
+  text-align: left;
+}
+table.calc-table tr.is-bottleneck th,
+table.calc-table tr.is-bottleneck td {
+  font-weight: 700;
+}
+table.calc-table tr.is-bottleneck th::after {
+  content: "  ◀ bottleneck";
+  font-weight: 600;
+  color: #C2410C;
+}
+
+.calc-bar {
+  display: inline-block;
+  width: 90px;
+  height: 10px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border-radius: 5px;
+  background: var(--darkened-bg);
+  overflow: hidden;
+}
+.calc-bar-fill {
+  display: block;
+  height: 100%;
+}
+.calc-bar-fill.load-ok { background: #2563EB; }
+.calc-bar-fill.load-warn { background: #D97706; }
+.calc-bar-fill.load-over { background: #B91C1C; }
+
+.calc-load-text.load-warn { color: #D97706; font-weight: 600; }
+.calc-load-text.load-over { color: #B91C1C; font-weight: 600; }
+
+.calc-note {
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  color: var(--body-quiet-color);
+}

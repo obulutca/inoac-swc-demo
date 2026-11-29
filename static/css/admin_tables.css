@@ -1,0 +1,21 @@
+/* Compact inline tables (D-030, core.admin_mixins.CompactInlineMixin).
+   Django prints the saved row's name in a caption line above every row; the same data is
+   already in the row, so the caption is hidden and the row gets its normal height. */
+
+.inline-group .tabular fieldset.compact-inline tr.has_original td {
+  padding-top: 8px;
+}
+
+.inline-group .tabular fieldset.compact-inline td.original p {
+  display: none;
+}
+
+/* Fields locked for the user's role (Editor, D-036): clearly greyed out, in light and dark theme. */
+#content-main input:disabled,
+#content-main select:disabled,
+#content-main textarea:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background-color: var(--darkened-bg);
+  border-style: dashed;
+}

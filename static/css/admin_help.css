@@ -1,0 +1,116 @@
+/* Help button and popup on admin pages. Uses the admin's own colour variables,
+   so it follows the light and dark admin theme. */
+
+.title-with-help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-help-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--darkened-bg);
+  color: var(--body-fg);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.section-help-button:hover,
+.section-help-button:focus-visible {
+  border-color: var(--primary);
+  color: var(--link-fg);
+}
+
+dialog.section-help {
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--body-bg);
+  color: var(--body-fg);
+}
+dialog.section-help::backdrop {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+.section-help-body {
+  padding: 20px 24px 24px;
+}
+
+.section-help-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.section-help-header h2 {
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: var(--body-fg);
+  font-size: 1.25rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.section-help-close {
+  min-width: 40px;
+  min-height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--body-fg);
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.section-help-close:hover,
+.section-help-close:focus-visible {
+  background: var(--darkened-bg);
+}
+
+.section-help-summary,
+.section-help-example {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.section-help-example {
+  padding: 8px 12px;
+  border-left: 3px solid var(--primary);
+  background: var(--darkened-bg);
+}
+
+table.section-help-fields {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+table.section-help-fields th,
+table.section-help-fields td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--hairline-color);
+  vertical-align: top;
+  text-align: left;
+  line-height: 1.45;
+}
+table.section-help-fields tbody th {
+  width: 30%;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.section-help-guide {
+  margin: 16px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}

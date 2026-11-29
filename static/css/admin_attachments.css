@@ -1,0 +1,10 @@
+/* Attachment previews in the admin (step 1.7). */
+
+img.attachment-thumb {
+  display: block;
+  max-width: 120px;
+  max-height: 72px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: #FFFFFF;
+}

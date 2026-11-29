@@ -1,0 +1,26 @@
+/* Company logo in the admin header. The logo has a white background, so it sits on a
+   white plate that works on both the light and the dark admin theme. */
+
+#site-name .brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#site-name .brand-logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #FFFFFF;
+}
+
+#site-name .brand-logo img {
+  display: block;
+  width: auto;
+  height: 34px;
+}
+
+#site-name .brand-title {
+  line-height: 1.2;
+}

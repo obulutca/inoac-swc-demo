@@ -1,0 +1,38 @@
+/* "How to enter a program" page in the admin. */
+
+.entry-guide {
+  max-width: 920px;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.entry-guide .guide-lead {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.entry-guide .guide-section {
+  margin-bottom: 18px;
+  padding-bottom: 6px;
+}
+
+.entry-guide .guide-section > p,
+.entry-guide .guide-section > ul,
+.entry-guide .guide-section > ol {
+  margin: 10px 14px;
+}
+
+.entry-guide .guide-section li {
+  margin-bottom: 6px;
+  list-style-position: outside;
+}
+
+.entry-guide .guide-section table {
+  width: 100%;
+}
+
+.entry-guide .guide-section table th[scope="row"] {
+  width: 28%;
+  white-space: normal;
+  vertical-align: top;
+}
