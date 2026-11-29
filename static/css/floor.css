@@ -134,6 +134,9 @@ body.floor {
 .floor-step-time { width: 80px; flex: none; text-align: right; font-weight: 600; }
 .floor-note { display: block; font-size: 16px; color: var(--floor-muted); }
 .floor-note-safety { color: #FECACA; }
+.floor-pictures { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.floor-pictures a { display: flex; flex-direction: column; gap: 4px; color: var(--floor-muted); font-size: 14px; }
+.floor-pictures img { width: 180px; height: 130px; object-fit: cover; border-radius: 10px; border: 2px solid var(--floor-line); }
 .floor-sym { font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 6px; background: #1E3A5F; color: #BFD3EE; }
 .floor-sym-safety { background: #4A1D1D; color: #FECACA; }
 .floor-sym-qc { background: #1E3A5F; color: #BFD3EE; }

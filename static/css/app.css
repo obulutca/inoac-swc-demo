@@ -75,7 +75,6 @@ a:hover { color: var(--link-hover); }
   min-height: 100vh;
   display: flex;
   flex-wrap: wrap;
-  align-content: flex-start; /* when the sidebar wraps above the page (phone), no stretched gap */
 }
 
 .sidebar {
@@ -773,9 +772,110 @@ a.chip:hover { outline: 2px solid #93C5FD; color: var(--text); }
 .swatch-takt { height: 0 !important; border-top: 2px dashed var(--takt-line); }
 .swatch-cycle { height: 0 !important; border-top: 2px solid #1F3A5F; opacity: 0.5; }
 
+/* ================================================================================
+   P10 (D-040): edit mode, attachments panel, wizard
+   ================================================================================ */
+
+.page-messages, .edit-messages { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.page-messages li, .edit-messages li { padding: 10px 14px; border-radius: 8px; font-size: 14px; background: #EFF6FF; color: #1E3A8A; }
+.page-messages .msg-success, .edit-messages .msg-success { background: #DCFCE7; color: #166534; }
+.page-messages .msg-error, .edit-messages .msg-error { background: #FEF2F2; color: #991B1B; }
+.button-small { min-height: 36px; padding: 6px 12px; font-size: 14px; }
+
+.swc-doc.is-editing { border-color: #93C5FD; box-shadow: 0 0 0 3px #DBEAFE; }
+.edit-bar {
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between;
+  padding: 10px 14px; border-radius: 10px; background: #EFF6FF; color: #1E3A8A; font-size: 14px;
+}
+.edit-bar p { margin: 0; }
+.edit-bar form { margin: 0; }
+.takt-form {
+  display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end;
+  padding: 10px 14px; border: 1px dashed #CBD5E1; border-radius: 10px; font-size: 13px;
+}
+.takt-form label { display: flex; flex-direction: column; gap: 4px; color: var(--text-secondary); }
+.takt-form input { width: 110px; min-height: 38px; padding: 6px 8px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; }
+.takt-form-title { align-self: center; }
+.staffing-form { display: inline-flex; gap: 6px; align-items: center; margin-left: 12px; font-weight: 400; font-size: 13px; }
+.staffing-form input { width: 64px; min-height: 34px; padding: 4px 6px; border: 1px solid #9AA5B1; border-radius: 6px; font: inherit; }
+
+.swc-table .col-actions { width: 236px; }
+.is-editing .swc-table { min-width: 900px; }
+.icon-count { margin-left: 3px; }
+.row-actions { white-space: nowrap; }
+.row-actions form { display: inline; margin: 0; }
+.icon-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 2px;
+  min-width: 34px; min-height: 34px; padding: 0 6px; margin: 1px;
+  border: 1px solid #CBD5E1; border-radius: 6px; background: #FFFFFF; color: var(--text);
+  font: inherit; font-size: 15px; cursor: pointer;
+}
+.icon-button:hover { border-color: var(--accent); color: var(--text); }
+.icon-button:disabled { opacity: 0.35; cursor: not-allowed; }
+.icon-danger:hover { border-color: var(--over); color: var(--over); }
+.icon-count { font-size: 11px; font-weight: 700; color: var(--accent); }
+.add-row td { background: #F8FAFC; }
+
+.edit-row td { background: #F8FAFC; padding: 12px 14px !important; }
+/* Forms and panels inside the wide table stay in view (the table itself scrolls sideways). */
+.edit-row .el-form, .photo-row .attach-panel, .add-row .button {
+  position: sticky;
+  left: 14px;
+  max-width: min(880px, calc(100vw - 120px));
+}
+.el-form-title { margin: 0 0 8px; font-weight: 700; }
+.el-form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px 12px; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.field label { color: var(--text-secondary); font-weight: 600; }
+.field-wide { grid-column: 1 / -1; }
+.field-check label { display: flex; align-items: center; gap: 6px; margin-top: 20px; color: var(--text); }
+.field input:not([type="checkbox"]), .field select, .field textarea {
+  min-height: 40px; padding: 6px 8px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; font-size: 14px; background: #FFFFFF; width: 100%;
+}
+.field textarea { min-height: 52px; }
+.field.has-error input, .field.has-error select { border-color: var(--over); }
+.form-error { padding: 8px 12px; border-radius: 8px; background: #FEF2F2; color: #991B1B; font-size: 14px; margin-bottom: 8px; }
+.form-error p { margin: 0; }
+.el-form-actions { display: flex; gap: 8px; margin-top: 10px; }
+
+.el-media { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.el-thumb { width: 56px; height: 42px; object-fit: cover; border-radius: 4px; border: 1px solid var(--border); }
+.el-file { font-size: 12px; }
+
+.attach-panel { display: flex; flex-direction: column; gap: 10px; }
+.attach-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.attach-head h3 { margin: 0; font-size: 15px; }
+.attach-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.attach-list li { display: flex; flex-direction: column; gap: 4px; width: 150px; font-size: 13px; }
+.attach-list form { margin: 0; }
+.attach-thumb { width: 150px; height: 100px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); }
+.attach-file { display: flex; align-items: center; justify-content: center; width: 150px; height: 100px; border: 1px dashed #CBD5E1; border-radius: 8px; font-weight: 700; }
+.attach-form { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-end; font-size: 13px; }
+.attach-form label { display: flex; flex-direction: column; gap: 4px; color: var(--text-secondary); font-weight: 600; }
+.attach-form input[type="text"], .attach-form select { min-height: 38px; padding: 6px 8px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; }
+.doc-attachments { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; padding-top: 12px; border-top: 1px dashed var(--border); }
+.photo-row td { background: #F8FAFC; padding: 12px 14px !important; }
+
+/* New-program wizard */
+.wizard-steps { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; counter-reset: step; }
+.wizard-steps li { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--muted-bg); color: var(--text-secondary); font-size: 14px; }
+.wizard-steps li.is-current { background: var(--accent); color: #FFFFFF; font-weight: 600; }
+.wizard-steps li.is-done { background: #DCFCE7; color: #166534; }
+.wizard-steps li a { color: inherit; }
+.wizard-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.wizard-table th { text-align: left; font-weight: 600; color: var(--text-secondary); padding: 6px; font-size: 13px; }
+.wizard-table td { padding: 4px 6px; border-top: 1px solid var(--border); vertical-align: top; }
+.wizard-table input, .wizard-table select {
+  width: 100%; min-height: 38px; padding: 5px 7px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; font-size: 14px; background: #FFFFFF;
+}
+.wizard-table .field-error { display: block; }
+.wizard-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+.wizard-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px 16px; }
+
 /* Tablet and narrower: the sidebar becomes a compact bar above the page.
    (Kept near the end of the file so it overrides the rules above.) */
 @media (max-width: 900px) {
+  .shell { align-content: flex-start; } /* the sidebar sits above the page: no stretched gap */
   .sidebar {
     flex-direction: row;
     flex-wrap: wrap;

@@ -9,7 +9,7 @@
   <script src="../../static/vendor/htmx/htmx-2.0.11.min.js" defer></script>
   <script src="../../static/js/app.js" defer></script>
 </head>
-<body>
+<body hx-headers='{"X-CSRFToken": "qkJsCUXX57KijdnE0pMniektFtjCrh7ecSVTE7BME4CN4Fh8E3AoNvxvoOQZ5rxp"}'>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="demo-banner" role="note">DEMO · fictional sample data · read-only — the real system runs on the company network</div>
   <div class="shell">
@@ -31,6 +31,7 @@
     <main class="main" id="main">
       
       
+      
 <nav class="breadcrumbs no-print" aria-label="Breadcrumbs">
   <a href="../../index.html">Programs</a> <span aria-hidden="true">/</span>
   <a href="../../programs/SMPL01/index.html">SMPL01</a> <span aria-hidden="true">/</span>
@@ -40,10 +41,16 @@
 <div class="toolbar no-print">
   <a class="button button-secondary" href="../../programs/SMPL01/journey/step-4.html">Show in journey</a>
   
+  
   <button type="button" class="button" data-print>Print</button>
 </div>
 
-<article class="swc-doc">
+
+
+
+<article class="swc-doc" id="swc-doc">
+  
+
   <div class="table-scroll">
     <table class="doc-head">
       <tr>
@@ -86,16 +93,21 @@
       
         
         <tbody class="swc-station is-bottleneck">
-          <tr class="station-head"><th colspan="9" scope="rowgroup">Station 1 · Sanding booth <span class="muted">· 1 operator</span></th></tr>
+          <tr class="station-head"><th colspan="9" scope="rowgroup">
+            Station 1 · Sanding booth
+             <span class="muted">· 1 operator</span>
+          </th></tr>
           
             
-            <tr>
+            
+            <tr id="el-10">
               <td class="mono">1</td>
               <td>
                 Walk to molded-Upper WIP rack
                 
                 
                 
+                
               </td>
               <td></td>
               <td class="mono"></td>
@@ -111,17 +123,22 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-11">
               <td class="mono">2</td>
               <td>
                 Pick one Upper
                 
                 
                 
+                
               </td>
               <td></td>
               <td class="mono"></td>
@@ -137,14 +154,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-12">
               <td class="mono">3</td>
               <td>
                 Walk back to booth
+                
                 
                 
                 
@@ -163,14 +185,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-13">
               <td class="mono">4</td>
               <td>
                 Place Upper on sanding buck
+                
                 
                 
                 
@@ -189,14 +216,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-14">
               <td class="mono">5</td>
               <td>
                 Scuff-sand A-surface with P400 pad
+                
                 
                 
                 
@@ -215,14 +247,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-15">
               <td class="mono">6</td>
               <td>
                 Blow off dust and tack-rag A-surface
+                
                 
                 
                 
@@ -241,14 +278,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-16">
               <td class="mono">7</td>
               <td>
                 Mask bond flange with masking tape
+                
                 
                 
                 
@@ -267,14 +309,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-17">
               <td class="mono">8</td>
               <td>
                 Check A-surface under light
+                
                 
                 
                 
@@ -293,14 +340,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-18">
               <td class="mono">9</td>
               <td>
                 Place Upper on paint skid
+                
                 
                 
                 
@@ -319,8 +371,13 @@
                   
                 </span>
               </td>
+              
             </tr>
             
+            
+            
+          
+          
           
           <tr class="station-total">
             <td colspan="4">
@@ -332,6 +389,7 @@
               
             </td>
           </tr>
+          
         </tbody>
         
       
@@ -523,7 +581,10 @@
       
     </div>
   </div>
+
+  
 </article>
+
 
     </main>
   </div>

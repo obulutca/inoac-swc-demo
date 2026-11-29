@@ -9,7 +9,7 @@
   <script src="../../static/vendor/htmx/htmx-2.0.11.min.js" defer></script>
   <script src="../../static/js/app.js" defer></script>
 </head>
-<body>
+<body hx-headers='{"X-CSRFToken": "CvLQVF4th5AuMiKSjybCv59aaPQwtp8Qo3XhXSIiQ2sZxKEmXcZD0mmcTanT7zy1"}'>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="demo-banner" role="note">DEMO · fictional sample data · read-only — the real system runs on the company network</div>
   <div class="shell">
@@ -31,6 +31,7 @@
     <main class="main" id="main">
       
       
+      
 <nav class="breadcrumbs no-print" aria-label="Breadcrumbs">
   <a href="../../index.html">Programs</a> <span aria-hidden="true">/</span>
   <a href="../../programs/SMPL01/index.html">SMPL01</a> <span aria-hidden="true">/</span>
@@ -40,10 +41,16 @@
 <div class="toolbar no-print">
   <a class="button button-secondary" href="../../programs/SMPL01/journey/step-6.html">Show in journey</a>
   
+  
   <button type="button" class="button" data-print>Print</button>
 </div>
 
-<article class="swc-doc">
+
+
+
+<article class="swc-doc" id="swc-doc">
+  
+
   <div class="table-scroll">
     <table class="doc-head">
       <tr>
@@ -86,13 +93,18 @@
       
         
         <tbody class="swc-station is-bottleneck">
-          <tr class="station-head"><th colspan="9" scope="rowgroup">Station 1 · At-press operator <span class="muted">· 1 operator</span></th></tr>
+          <tr class="station-head"><th colspan="9" scope="rowgroup">
+            Station 1 · At-press operator
+             <span class="muted">· 1 operator</span>
+          </th></tr>
           
             
-            <tr>
+            
+            <tr id="el-26">
               <td class="mono">1</td>
               <td>
                 Mold cycle runs; robot places Lower on out-conveyor
+                
                 
                 
                 
@@ -111,14 +123,19 @@
                   <span class="seg seg-machine" style="width: 100%"></span>
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-27">
               <td class="mono">2</td>
               <td>
                 Pick Lower from conveyor
+                
                 
                 
                 
@@ -137,14 +154,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-28">
               <td class="mono">3</td>
               <td>
                 Inspect for short shot and flash
+                
                 
                 
                 
@@ -163,14 +185,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-29">
               <td class="mono">4</td>
               <td>
                 Trim flash at clip towers
+                
                 
                 
                 
@@ -189,14 +216,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-30">
               <td class="mono">5</td>
               <td>
                 Install 2 retainer clips
+                
                 
                 
                 
@@ -215,14 +247,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-31">
               <td class="mono">6</td>
               <td>
                 Place Lower in molded-Lower WIP rack
+                
                 
                 
                 
@@ -241,8 +278,13 @@
                   
                 </span>
               </td>
+              
             </tr>
             
+            
+            
+          
+          
           
           <tr class="station-total">
             <td colspan="4">
@@ -254,6 +296,7 @@
               
             </td>
           </tr>
+          
         </tbody>
         
       
@@ -406,7 +449,10 @@
       
     </div>
   </div>
+
+  
 </article>
+
 
     </main>
   </div>

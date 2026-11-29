@@ -9,7 +9,7 @@
   <script src="../../static/vendor/htmx/htmx-2.0.11.min.js" defer></script>
   <script src="../../static/js/app.js" defer></script>
 </head>
-<body>
+<body hx-headers='{"X-CSRFToken": "4tZaJKen6kPELZexZBwL0lHYOs2h1ow6Q1bBLXScFhH9wr81DfkMvCU0xNzEFyWh"}'>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="demo-banner" role="note">DEMO · fictional sample data · read-only — the real system runs on the company network</div>
   <div class="shell">
@@ -31,6 +31,7 @@
     <main class="main" id="main">
       
       
+      
 <nav class="breadcrumbs no-print" aria-label="Breadcrumbs">
   <a href="../../index.html">Programs</a> <span aria-hidden="true">/</span>
   <a href="../../programs/SMPL01/index.html">SMPL01</a> <span aria-hidden="true">/</span>
@@ -40,10 +41,16 @@
 <div class="toolbar no-print">
   <a class="button button-secondary" href="../../programs/SMPL01/journey/step-5.html">Show in journey</a>
   
+  
   <button type="button" class="button" data-print>Print</button>
 </div>
 
-<article class="swc-doc">
+
+
+
+<article class="swc-doc" id="swc-doc">
+  
+
   <div class="table-scroll">
     <table class="doc-head">
       <tr>
@@ -86,13 +93,18 @@
       
         
         <tbody class="swc-station is-bottleneck">
-          <tr class="station-head"><th colspan="9" scope="rowgroup">Station 1 · Load <span class="muted">· 1 operator</span></th></tr>
+          <tr class="station-head"><th colspan="9" scope="rowgroup">
+            Station 1 · Load
+             <span class="muted">· 1 operator</span>
+          </th></tr>
           
             
-            <tr>
+            
+            <tr id="el-19">
               <td class="mono">1</td>
               <td>
                 Pick sanded Upper from skid
+                
                 
                 
                 
@@ -111,14 +123,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-20">
               <td class="mono">2</td>
               <td>
                 Hang Upper on paint carrier
+                
                 
                 
                 
@@ -137,14 +154,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-21">
               <td class="mono">3</td>
               <td>
                 Confirm carrier ID on line HMI
+                
                 
                 
                 
@@ -163,14 +185,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-22">
               <td class="mono">4</td>
               <td>
                 Paint line: flame treat, primer, base, clear, bake (conveyor pitch)
+                
                 
                 
                 
@@ -189,8 +216,13 @@
                   <span class="seg seg-machine" style="width: 100%"></span>
                 </span>
               </td>
+              
             </tr>
             
+            
+            
+          
+          
           
           <tr class="station-total">
             <td colspan="4">
@@ -202,18 +234,24 @@
               
             </td>
           </tr>
+          
         </tbody>
         
       
         
         <tbody class="swc-station">
-          <tr class="station-head"><th colspan="9" scope="rowgroup">Station 2 · Unload and inspect <span class="muted">· 1 operator</span></th></tr>
+          <tr class="station-head"><th colspan="9" scope="rowgroup">
+            Station 2 · Unload and inspect
+             <span class="muted">· 1 operator</span>
+          </th></tr>
           
             
-            <tr>
+            
+            <tr id="el-23">
               <td class="mono">5</td>
               <td>
                 Unload Upper from carrier
+                
                 
                 
                 
@@ -232,14 +270,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-24">
               <td class="mono">6</td>
               <td>
                 Inspect paint in light booth
+                
                 
                 
                 
@@ -258,14 +301,19 @@
                   
                 </span>
               </td>
+              
             </tr>
+            
+            
             
           
             
-            <tr>
+            
+            <tr id="el-25">
               <td class="mono">7</td>
               <td>
                 Tag result and place on painted-Upper rack
+                
                 
                 
                 
@@ -284,8 +332,13 @@
                   
                 </span>
               </td>
+              
             </tr>
             
+            
+            
+          
+          
           
           <tr class="station-total">
             <td colspan="4">
@@ -297,6 +350,7 @@
               
             </td>
           </tr>
+          
         </tbody>
         
       
@@ -472,7 +526,10 @@
       
     </div>
   </div>
+
+  
 </article>
+
 
     </main>
   </div>
