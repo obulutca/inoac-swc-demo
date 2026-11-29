@@ -872,6 +872,42 @@ a.chip:hover { outline: 2px solid #93C5FD; color: var(--text); }
 .wizard-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
 .wizard-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px 16px; }
 
+/* SWC revisions (step 4.4, D-041) */
+.revision-bar {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 20px;
+  margin: 0 0 14px; padding: 10px 14px; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+}
+.revision-chips, .revision-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.revision-actions p { margin: 0; }
+.rev-chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px;
+  border: 1px solid transparent; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none;
+}
+.rev-chip span { font-weight: 500; font-size: 13px; }
+a.rev-chip:hover { text-decoration: none; filter: brightness(0.96); }
+.rev-chip.is-current { border-color: currentColor; box-shadow: 0 0 0 1px currentColor inset; }
+.rev-released { background: #DCFCE7; color: #166534; }
+.rev-draft { background: #FEF3C7; color: #92400E; }
+.rev-in_review { background: #E0F2FE; color: #075985; }
+.rev-obsolete { background: #F1F5F9; color: #64748B; }
+.rev-text-released { color: #166534; }
+.rev-text-draft { color: #92400E; }
+.rev-text-in_review { color: #075985; }
+.rev-text-obsolete { color: #64748B; }
+.rev-banner { margin: 0 0 12px; padding: 10px 14px; border-radius: 8px; border-left: 4px solid; font-size: 15px; }
+.rev-banner-draft { background: #FFFBEB; border-color: var(--warn); color: #78350F; }
+.rev-banner-in_review { background: #F0F9FF; border-color: #0284C7; color: #0C4A6E; }
+.rev-banner-obsolete { background: var(--muted-bg); border-color: #94A3B8; color: #334155; }
+.inline-form { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.inline-form label { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-secondary); }
+.inline-form input[type="text"] {
+  min-height: 36px; padding: 5px 9px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; font-size: 14px; max-width: 100%;
+}
+.review-note { margin: 0; padding: 6px 10px; background: #FFF7ED; border-radius: 6px; font-size: 14px; color: #7C2D12; }
+.sign-off { width: 100%; min-width: 640px; margin-top: 14px; border-collapse: collapse; font-size: 14px; }
+.sign-off th, .sign-off td { border: 1px solid #9AA5B1; padding: 6px 8px; text-align: left; vertical-align: top; }
+.sign-off th { background: var(--muted-bg); font-weight: 600; font-size: 13px; }
+
 /* Tablet and narrower: the sidebar becomes a compact bar above the page.
    (Kept near the end of the file so it overrides the rules above.) */
 @media (max-width: 900px) {
