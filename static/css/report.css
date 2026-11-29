@@ -1,0 +1,121 @@
+/* PDF reports (P11, D-042): US Letter landscape, printed by Edge / Chromium.
+   Loaded after app.css, which brings the fonts, SWC table, bars, chips and charts. */
+
+@page { size: letter landscape; margin: 0; }
+
+body.report {
+  display: block;
+  margin: 0;
+  background: #FFFFFF;
+  color: #111827;
+  font-size: 10.5px;
+  line-height: 1.35;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.report .sheet { break-after: page; position: relative; }
+.report .sheet:last-of-type { break-after: auto; }
+.report .muted { color: #6B7280; }
+.report .small { font-size: 9px; }
+.report .strong { font-weight: 700; }
+.report .demo-note { margin: 0 0 4px; font-size: 9px; font-weight: 700; color: #92400E; }
+
+/* Header block */
+.report .sheet-top { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+.report .sheet-logo { width: 120px; margin-top: 4px; }
+.report .doc-head { min-width: 0; flex: 1; font-size: 10px; }
+.report .doc-head td, .report .doc-head th { padding: 3px 6px; }
+.report .doc-title { font-size: 15px; width: 150px; }
+.report .big { font-size: 13px; }
+
+.report .draft-band {
+  margin: 4px 0 6px; padding: 5px 10px; background: #C00000; color: #FFFFFF; font-weight: 700; font-size: 11px;
+}
+.report .draft-watermark {
+  position: fixed; top: 34%; left: 18%; z-index: 0; pointer-events: none;
+  font-size: 150px; font-weight: 800; letter-spacing: 12px; color: rgba(192, 0, 0, 0.10); transform: rotate(-18deg);
+}
+.report .draft-note-fixed {
+  position: fixed; top: 0; right: 0; font-size: 8px; font-weight: 700; color: #C00000;
+}
+
+/* Work element table */
+.report .report-table { min-width: 0; font-size: 9.5px; }
+.report .report-table thead { display: table-header-group; }
+.report .report-table td, .report .report-table th { padding: 2px 5px; }
+.report .report-table tr { break-inside: avoid; }
+.report .report-table .col-bar { width: 17%; }
+.report .report-table .col-t { width: 46px; }
+.report .report-table .col-no { width: 26px; }
+.report .report-table .col-sym, .report .report-table .col-qty { width: 34px; }
+.report .station-head th { font-size: 10px; padding: 3px 6px; }
+.report .station-total td { font-size: 9.5px; }
+.report .time-bar { height: 9px; }
+.report .el-note { font-size: 8.5px; }
+.report .el-thumb { height: 34px; width: auto; border-radius: 3px; margin: 2px 4px 0 0; }
+.report .sym { font-size: 8px; padding: 0 4px; }
+
+/* Summary block (RevC WorkChart footer), PPE and symbols */
+.report .sheet-bottom { display: flex; gap: 18px; margin-top: 8px; break-inside: avoid; }
+.report .report-summary { border-collapse: collapse; font-size: 9.5px; min-width: 330px; }
+.report .report-summary th { text-align: left; font-weight: 600; background: #F7F7F7; padding: 2px 8px; border: 1px solid #D1D5DB; }
+.report .report-summary td { padding: 2px 8px; border: 1px solid #D1D5DB; text-align: right; }
+.report .status-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-weight: 700; font-size: 9px; }
+.report .status-ok { background: #D7EDD2; color: #14532D; }
+.report .status-over { background: #F8CBCB; color: #9C0006; }
+.report .report-side { display: flex; gap: 22px; flex: 1; }
+.report .ppe-list, .report .symbol-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.report .ppe-list li { display: flex; align-items: center; gap: 6px; }
+.report .ppe-icon { width: 24px; height: 24px; flex: none; }
+.report .doc-sub { font-size: 11px; margin: 0 0 4px; }
+.report .legend { gap: 10px; margin-top: 6px; }
+.report .sign-off { min-width: 0; margin-top: 8px; font-size: 9.5px; break-inside: avoid; }
+.report .sign-off th, .report .sign-off td { padding: 3px 6px; }
+
+/* Second page: layout, walk sequence, charts, parts */
+.report .sheet-caption { margin: 0 0 6px; font-size: 10px; color: #374151; }
+.report .layout-row { display: flex; gap: 14px; break-inside: avoid; }
+.report .report-layout { flex: 1.4; margin: 0; border: 1px solid #D1D5DB; border-radius: 6px; padding: 6px; text-align: center; }
+.report .report-layout img { max-width: 100%; max-height: 300px; object-fit: contain; }
+.report .report-layout figcaption { font-size: 9px; color: #6B7280; }
+.report .layout-empty { padding: 40px 10px; color: #6B7280; }
+.report .walk-sequence { flex: 1; border: 1px solid #D1D5DB; border-radius: 6px; padding: 8px 10px; background: #F9FAFB; }
+.report .walk-station { display: flex; gap: 8px; margin-bottom: 6px; }
+.report .walk-badge {
+  flex: none; width: 20px; height: 20px; border-radius: 4px; background: #1F4E79; color: #FFFFFF;
+  font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 10px;
+}
+.report .walk-station ol { margin: 2px 0 0; padding-left: 18px; }
+.report .combo { margin-top: 10px; break-inside: avoid; }
+.report .combo-table { font-size: 9px; min-width: 0; }
+.report .combo-table td, .report .combo-table th { padding: 1px 4px; }
+.report .combo .small.muted { display: none; }
+.report .chart-row { display: flex; gap: 14px; margin-top: 10px; break-inside: avoid; }
+.report .report-balance { flex: 1.2; }
+.report .report-balance svg { width: 100%; height: auto; max-height: 260px; }
+.report .report-bom { flex: 1; }
+.report .data-table.compact { font-size: 9px; width: 100%; }
+.report .data-table.compact td, .report .data-table.compact th { padding: 2px 5px; }
+
+/* Program book */
+.report .book-cover { padding-top: 10px; }
+.report .cover-logo { width: 190px; }
+.report .cover-kicker { margin: 18px 0 2px; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; color: #6B7280; }
+.report .cover-title { margin: 0; font-size: 30px; }
+.report .cover-title span { font-weight: 500; color: #374151; }
+.report .cover-meta { margin: 4px 0 14px; color: #374151; }
+.report .cover-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+.report .cover-kpis > div { border: 1px solid #D1D5DB; border-radius: 8px; padding: 8px 10px; display: grid; }
+.report .kpi-label { font-size: 9px; text-transform: uppercase; color: #6B7280; }
+.report .kpi-value { font-size: 20px; font-weight: 700; }
+.report .kpi-note { font-size: 8.5px; color: #6B7280; }
+.report .contents-table a { color: inherit; text-decoration: none; }
+.report .book-heading { font-size: 15px; margin: 0 0 8px; }
+.report .strip { font-size: 9px; }
+.report .chip { font-size: 9px; padding: 2px 7px; }
+.report .mono { font-size: 9px; }
+.report .doc-head .mono { font-size: 9.5px; }
+.report .report-summary .mono { font-size: 9.5px; }
+.report .strip-label, .report .strip-text { font-size: 10px; }
+.report .strip-row { gap: 6px; padding: 3px 0; }

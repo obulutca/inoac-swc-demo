@@ -733,6 +733,8 @@ a.chip:hover { outline: 2px solid #93C5FD; color: var(--text); }
 .svg-machine { fill: var(--machine); }
 .svg-takt { stroke: var(--takt-line); stroke-width: 2; stroke-dasharray: 6 4; }
 .svg-takt-label { font-size: 12px; font-weight: 700; fill: var(--takt-line); }
+.svg-target { stroke: #15803D; stroke-width: 1.5; stroke-dasharray: 2 4; }
+.svg-target-label { font-size: 12px; font-weight: 600; fill: #15803D; }
 .svg-value { font-size: 13px; font-weight: 600; fill: var(--text); }
 .svg-value.svg-strong { font-weight: 800; }
 .svg-value.load-fill-warn { fill: var(--warn-text); }
