@@ -953,3 +953,25 @@ a.rev-chip:hover { text-decoration: none; filter: brightness(0.96); }
   .swc-table tr { break-inside: avoid; }
   .seg, .swatch, .swc-table thead th, .station-head th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* Program import (step 6.1, D-043) */
+.import-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.import-steps .card { margin: 0; }
+.card-title { display: flex; align-items: center; gap: 10px; font-size: 18px; margin: 0 0 10px; }
+.step-no {
+  display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px;
+  background: var(--accent); color: #FFFFFF; font-size: 15px; font-weight: 700;
+}
+.upload-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+.upload-form input[type="file"] { font: inherit; font-size: 14px; max-width: 100%; }
+.import-result.is-ok { border-left: 5px solid #16A34A; }
+.import-result.has-errors { border-left: 5px solid var(--over); }
+.import-counts { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; padding: 0; margin: 0 0 14px; }
+.import-counts li { background: var(--muted-bg); border-radius: 8px; padding: 6px 12px; font-size: 14px; }
+.import-issues .issue-error td { background: #FEF2F2; }
+.badge-over { background: #FEE2E2; color: #991B1B; }
+.download-list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 14px; }
+.download-list li { display: grid; gap: 2px; }
+.download-title { font-weight: 600; font-size: 17px; }
+.start-from { display: grid; gap: 6px; margin: 14px 0 6px; justify-items: start; }
+.start-from select { width: 100%; min-height: 38px; padding: 4px 8px; border: 1px solid #CBD5E1; border-radius: 6px; font: inherit; font-size: 14px; background: #FFFFFF; }
