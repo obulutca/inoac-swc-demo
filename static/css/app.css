@@ -75,6 +75,7 @@ a:hover { color: var(--link-hover); }
   min-height: 100vh;
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start; /* when the sidebar wraps above the page (phone), no stretched gap */
 }
 
 .sidebar {
